@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Raleway", sans-serif;
+    background-color:#2F6832 ;
+    color:#CAFA2D
+}
+
+header{
+    padding-top: 2.5%;
+    text-align: center;
+    
+}
+
+main{
+    padding: 2% 0 2% 0;
+    margin: 2% 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    background-color:#2F6832;
+    text-align: center;
+    border-radius: 5%;
+}
+
+input{
+    padding: 1%;
+    margin-left: 0%;
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    border-radius: 10%;
+    background-color: #83A21D;
+    color: #CAFA2D;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight:800;
+}
+
+.select1{
+    padding: 1%;
+    margin-left: 5%;
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    border-radius: 10%;
+    background-color: #83A21D;
+    color:#CAFA2D;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight:800;
+}
+
+.select2{
+    padding: 1%;
+    margin-left: 41%;
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    border-radius: 10%;
+    background-color: #83A21D;
+    color:#CAFA2D;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight:800;
+}
+
+button{
+    padding: 1%;
+    margin-left: 41%;
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    border-radius: 10%;
+    background-color: #83A21D;
+    color: #CAFA2D;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight:800; 
+}
+
+p{
+    padding: 1%;
+    margin-left: 41%;
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    border-radius: 10%;
+    color:#CAFA2D;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight:800;
+}
+
+.container{
+    display: flex;
+    justify-content:center;
+    
+}
